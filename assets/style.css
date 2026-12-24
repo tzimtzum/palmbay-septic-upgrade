@@ -1,0 +1,48 @@
+:root{--ink:#0a2e3a;--teal:#0b6e5d;--teal2:#0e9a7d;--sand:#f6f1e5;--gold:#e8a81c;--mist:#eef5f3;--line:#d7e5e0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--mist);line-height:1.65;font-size:17px}
+h1,h2,h3,header,nav,.cta,button,label,.stat b,.eyebrow{font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+header{position:sticky;top:0;z-index:10;background:rgba(8,43,54,.97);color:#fff;padding:14px 5vw;display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;box-shadow:0 2px 18px rgba(8,43,54,.25)}
+header>a{color:#fff;text-decoration:none;font-weight:800;font-size:1.05rem;letter-spacing:.2px}
+header>a::before{content:"◉ ";color:var(--gold)}
+nav{display:flex;gap:18px;flex-wrap:wrap;margin-left:auto}
+nav a{color:#cfe6df;text-decoration:none;font-size:.92rem;font-weight:600}
+nav a:hover{color:#fff}
+main{max-width:1060px;margin:auto;padding:0 5vw 70px}
+.hero{margin:0 -5vw;padding:64px 5vw 110px;color:#fff;background:radial-gradient(900px 480px at 85% -10%,#177a68 0,transparent 60%),radial-gradient(700px 420px at -10% 110%,#0e5a74 0,transparent 55%),linear-gradient(135deg,#072b36,#0a4550 55%,#0b6e5d)}
+.eyebrow{letter-spacing:.22em;font-size:.78rem;font-weight:700;color:#ffd98a;margin:0}
+.hero h1{font-size:clamp(34px,5.6vw,58px);line-height:1.08;margin:.35em 0 .3em;max-width:15em;font-weight:800}
+.hero p{max-width:42em;font-size:1.12rem;color:#e6f2ee}
+.hero strong{color:#ffd98a}
+.stats{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:14px 18px;min-width:150px;backdrop-filter:blur(4px)}
+.stat b{display:block;font-size:1.5rem;color:#fff;line-height:1.1}
+.stat span{font-size:.85rem;color:#cfe6df}
+.cta{display:inline-block;background:var(--gold);color:#231a02;padding:15px 26px;border-radius:999px;text-decoration:none;font-weight:800;box-shadow:0 8px 22px rgba(232,168,28,.4)}
+.cta:hover{background:#f4ba3d}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;margin:22px 0;box-shadow:0 10px 34px rgba(10,46,58,.08)}
+#checker{margin-top:-72px;position:relative;border-top:6px solid var(--gold);padding:34px}
+#checker h2{margin-top:0;font-size:1.7rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.grid .card{margin:0}
+h2{font-size:1.45rem;line-height:1.25;margin:1.4em 0 .5em}
+a{color:var(--teal);font-weight:600}
+.note{background:#fff7df;border-left:6px solid var(--gold);padding:18px 20px;border-radius:10px;margin:18px 0}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;counter-reset:step;margin:22px 0}
+.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;position:relative}
+.step::before{counter-increment:step;content:counter(step);display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:var(--teal);color:#fff;font-family:-apple-system,sans-serif;font-weight:800;margin-bottom:12px}
+.step h3{margin:.2em 0;font-size:1.05rem}
+label{display:block;font-weight:700;margin:18px 0 7px;font-size:.98rem}
+input,select,textarea{width:100%;padding:14px;border:1.5px solid #b9d2ca;border-radius:10px;font:inherit;background:#fbfdfc}
+input:focus,select:focus,textarea:focus{outline:3px solid rgba(14,154,125,.3);border-color:var(--teal2)}
+button{background:var(--teal);color:#fff;border:0;padding:15px 28px;border-radius:999px;font-weight:800;font-size:1rem;cursor:pointer;box-shadow:0 8px 20px rgba(11,110,93,.3)}
+button:hover{background:var(--teal2)}
+#result{margin-top:20px;font-size:1.05rem}
+.band{margin:34px -5vw 0;padding:44px 5vw;background:linear-gradient(120deg,#0a4550,#0b6e5d);color:#fff;text-align:center}
+.band h2{color:#fff;margin-top:0}
+.band p{max-width:40em;margin:auto auto 22px;color:#e6f2ee}
+footer{padding:36px 5vw;background:#072b36;color:#bcd6cf;font-size:.95rem}
+footer a{color:#ffd98a}
+.small{font-size:.9em;color:#5a767e}
+.hero .small{color:#cfe6df}
+@media(max-width:640px){body{font-size:16px}.hero{padding:44px 5vw 96px}#checker{padding:24px 20px}nav{gap:12px}nav a{font-size:.85rem}.stat{min-width:calc(50% - 7px)}}
